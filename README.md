@@ -1,6 +1,8 @@
-![郭涛 Guo Tao · 地理空间智能、大模型与智能体](./guotao.png)
+![郭涛 Guo Tao · 计算数学、现代软件工程、人工智能和数智农业](./guotao.png)
 
-我开发时空数据库和地图工具，也写书介绍如何设计、构建与验证智能体。想先试一试？可以[打开一张交互地图](https://guotao0628.github.io/EonLociMap-website/#map)，或者[从一本开源书开始](https://guotao0628.github.io/shutongbuddy/)。
+**研究方向**　计算数学、现代软件工程、人工智能和数智农业。
+
+想先试一试？可以[打开一张交互地图](https://guotao0628.github.io/EonLociMap-website/#map)，或者[从一本开源书开始](https://guotao0628.github.io/shutongbuddy/)。
 
 ## 01　开源产品
 
