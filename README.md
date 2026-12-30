@@ -1,34 +1,27 @@
-![郭涛 Guo Tao · 计算数学、现代软件工程、人工智能和数智农业](./guotao.png)
+[![郭涛 Guo Tao · 计算数学、现代软件工程、人工智能和数智农业](guotao.png)](https://guotao0628.github.io/guotao0628/)
 
 **研究方向**　计算数学、现代软件工程、人工智能和数智农业。
 
-想先试一试？可以[打开一张交互地图](https://guotao0628.github.io/EonLociMap-website/#map)，或者[从一本开源书开始](https://guotao0628.github.io/shutongbuddy/)。
+[浏览全部作品 ↗](https://guotao0628.github.io/guotao0628/)　·　[开源产品](https://guotao0628.github.io/guotao0628/#tools)　·　[开源书籍](https://guotao0628.github.io/guotao0628/#books)　·　[正式出版物](https://guotao0628.github.io/guotao0628/#published)
 
 ## 01　开源产品
 
-| 项目 | 你可以做什么 | 从这里开始 |
-| :--- | :--- | :--- |
-| **[EonLociDB](https://github.com/guotao0628/EonLociDB)**<br>时空数据库 | 导入雨量站数据，按流域和时段查询，再用回执核验数据来源。 | [快速开始](https://guotao0628.github.io/EonLociDB-website/quickstart/) · [正式版](https://github.com/guotao0628/EonLociDB/releases/latest) |
-| **[EonLociMap](https://github.com/guotao0628/EonLociMap)**<br>地图开发库 | 打开 GeoJSON，切换图层、拾取要素，体验 Windows 和 Web 二维测试版。 | [在线示例](https://guotao0628.github.io/EonLociMap-website/examples.html) · [API](https://guotao0628.github.io/EonLociMap-website/api.html) |
+| EonLociDB | EonLociMap |
+| :--- | :--- |
+| [![EonLociDB · 时空数据库 · 正式版](cards/1.png)](https://guotao0628.github.io/EonLociDB-website/quickstart/) | [![EonLociMap · 地图开发库 · 二维测试版](cards/2.png)](https://guotao0628.github.io/EonLociMap-website/examples.html) |
+| [快速开始 ↗](https://guotao0628.github.io/EonLociDB-website/quickstart/) · [GitHub 仓库](https://github.com/guotao0628/EonLociDB) | [在线示例 ↗](https://guotao0628.github.io/EonLociMap-website/examples.html) · [GitHub 仓库](https://github.com/guotao0628/EonLociMap) |
 
-## 02　开源书籍
+## 02　开源书籍与正式出版物
 
-### [《DeepSeek Harness 应用开发实践》](https://github.com/guotao0628/shutongbuddy)
+| 开源书籍 · 在线阅读 | 正式出版物 · 配套资料 |
+| :--- | :--- |
+| [![DeepSeek Harness 应用开发实践 · 从阅读到动手 · 开放阅读](cards/3.png)](https://guotao0628.github.io/shutongbuddy/) | [![大模型设计模式 · 面向开发者的模式指南 · 已出版](cards/4.png)](https://guotao0628.github.io/AIDP-Studio/) |
+| [在线阅读 ↗](https://guotao0628.github.io/shutongbuddy/) · [GitHub 仓库](https://github.com/guotao0628/shutongbuddy) | [图书专题 ↗](https://guotao0628.github.io/AIDP-Studio/) · [GitHub 仓库](https://github.com/guotao0628/AIDP-Studio) |
 
-从智能体应用的基础用法入手，结合配套插件与多智能体代码动手实践。
+## 03　产品与实验
 
-**[在线阅读 ↗](https://guotao0628.github.io/shutongbuddy/)**　·　[下载电子书](https://guotao0628.github.io/shutongbuddy/downloads/)　·　[配套代码](https://github.com/guotao0628/shutongbuddy)
+**[GeoAgent<sup>NEXT</sup>](https://guotao0628.github.io/GeoAgentNEXT/)**　比较数据管理、地图展示与地理分析工具。（产品入口） [仓库 ↗](https://github.com/guotao0628/GeoAgentNEXT)
 
-## 03　正式出版物
+**[GeoAgentBuddy](https://guotao0628.github.io/GeoAgent-Studio/)**　了解遥感与 GIS 实验设计、审阅和复现流程。（开发中） [仓库 ↗](https://github.com/guotao0628/GeoAgent-Studio)
 
-### [《大模型设计模式》](https://guotao0628.github.io/AIDP-Studio/)
-
-构建大模型应用时，如何选择合适的设计模式？从六类模式入手，了解不同问题的解决思路，并查阅配套资源。
-
-**[进入图书专题 ↗](https://guotao0628.github.io/AIDP-Studio/)**　·　[查看 AIDP Studio 仓库](https://github.com/guotao0628/AIDP-Studio)
-
-## 04　产品与实验
-
-[**GeoAgent<sup>NEXT</sup>**](https://guotao0628.github.io/GeoAgentNEXT/)　按任务选择时空数据库、地图开发库或地理智能工作台。  
-[**GeoAgentBuddy**](https://guotao0628.github.io/GeoAgent-Studio/)　了解遥感与 GIS 实验设计、分析审阅和复现流程。软件开发中。  
-[**TidyEgret**](https://guotao0628.github.io/tidyegret-studio/)　通过在线示例体验磁盘扫描、清理预览与恢复。Windows 内测中。
+**[TidyEgret](https://guotao0628.github.io/tidyegret-studio/)**　浏览磁盘扫描、清理预览与恢复示例。（Windows 内测） [仓库 ↗](https://github.com/guotao0628/tidyegret-studio)
