@@ -41,6 +41,11 @@
     "created": "2026-12-29",
     "events": [
       {
+        "tag": "v0.1.0",
+        "date": "2026-12-30",
+        "pre": false
+      },
+      {
         "tag": "v0.1.0-beta.2",
         "date": "2026-12-30",
         "pre": true

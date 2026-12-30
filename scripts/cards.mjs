@@ -24,6 +24,10 @@ for(const [i,x] of items.entries()){
  const row=data[i],color=colors[i]
  assert.equal(row.repo,x.repo)
  assert(Number.isSafeInteger(row.stars)&&/^20\d\d-\d\d-\d\d$/.test(row.updated))
+ if(i===1&&row.events.length){
+  x.state=row.events[0].pre?'二维预发布':'二维正式版'
+  x.status=row.events[0].pre?'2D preview':'Stable 2D'
+ }
  const status=row.events[0]?.tag||x.state
  const svg=`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 256" width="640" height="256" role="img" aria-label="${esc(x.title)}">
  <defs><linearGradient id="a" x2="1" y2=".5"><stop stop-color="#112c43"/><stop offset="1" stop-color="#091627"/></linearGradient></defs>

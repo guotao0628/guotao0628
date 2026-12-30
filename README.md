@@ -35,5 +35,5 @@
 ## 04　最新发行
 
 - 2026-12-30　[EonLociDB v0.1.2](https://github.com/guotao0628/EonLociDB/releases/tag/v0.1.2)
-- 2026-12-30　[EonLociMap v0.1.0-beta.2](https://github.com/guotao0628/EonLociMap/releases/tag/v0.1.0-beta.2) · 预发布
+- 2026-12-30　[EonLociMap v0.1.0](https://github.com/guotao0628/EonLociMap/releases/tag/v0.1.0)
 - 2026-12-21　[TidyEgret v0.1.5](https://github.com/guotao0628/tidyegret-studio/releases/tag/v0.1.5) · 预发布

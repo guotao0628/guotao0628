@@ -1,4 +1,4 @@
-import {readFileSync,writeFileSync,mkdirSync} from 'node:fs'
+import {readFileSync,writeFileSync} from 'node:fs'
 import assert from 'node:assert/strict'
 import {fileURLToPath} from 'node:url'
 import {resolve} from 'node:path'
@@ -35,20 +35,20 @@ async function get(url,api=false){
 }
 export function normalize(item,repo,releases){
  assert(repo.private===false&&repo.full_name===owner+'/'+item.repo&&!repo.fork)
- const events=releases.filter(r=>!r.draft&&r.published_at&&version.test(r.tag_name)).map(r=>({tag:r.tag_name,date:r.published_at.slice(0,10),pre:r.prerelease})).sort((a,b)=>b.date.localeCompare(a.date))
+ const events=releases.filter(r=>!r.draft&&r.published_at&&version.test(r.tag_name)).sort((a,b)=>Date.parse(b.published_at)-Date.parse(a.published_at)).map(r=>({tag:r.tag_name,date:r.published_at.slice(0,10),pre:r.prerelease}))
  const license=repo.license?.spdx_id
  return {repo:item.repo,stars:repo.stargazers_count,license:license&&license!=='NOASSERTION'?license:null,updated:repo.pushed_at.slice(0,10),created:repo.created_at.slice(0,10),events:events.slice(0,20)}
 }
 async function load(item){
  const root='https://api.github.com/repos/'+owner+'/'+item.repo
- const metadata=await get(root,true)
- const releases=await get(root+'/releases?per_page=100',true)
+ const metadata=await get(root+'?snapshot='+Date.now(),true)
+ const releases=await get(root+'/releases?per_page=100&snapshot='+Date.now(),true)
  for(const url of new Set(['https://github.com/'+owner+'/'+item.repo,...[item.zhPage,item.enPage].map(p=>'https://guotao0628.github.io/'+p)]))await get(url)
  const row=normalize(item,metadata,releases)
  console.log(row.repo,row.events[0]?.tag||'—',row.updated)
  return row
 }
-if(resolve(process.argv[1])===fileURLToPath(import.meta.url)){
+if(process.argv[1]&&resolve(process.argv[1])===fileURLToPath(import.meta.url)){
  validate(approved)
  const rows=[]
  for(let i=0;i<approved.length;i+=3)rows.push(...await Promise.all(approved.slice(i,i+3).map(load)))
