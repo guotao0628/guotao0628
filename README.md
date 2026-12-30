@@ -1,40 +1,32 @@
-# 郭涛 · 产品与出版物
+![郭涛 Guo Tao · 地理空间智能、大模型与智能体](./guotao.png)
 
-[地理智能产品](https://guotao0628.github.io/GeoAgentNEXT/) · [大模型设计模式](https://guotao0628.github.io/AIDP-Studio/) · [在线阅读](https://guotao0628.github.io/shutongbuddy/) · [著译作目录](https://geoturinglab.com/publications.html)
+我开发时空数据库和地图工具，也写书介绍如何设计、构建与验证智能体。想先试一试？可以[打开一张交互地图](https://guotao0628.github.io/EonLociMap-website/#map)，或者[从一本开源书开始](https://guotao0628.github.io/shutongbuddy/)。
 
-## GeoAgent<sup>NEXT</sup> · 从空间数据到空间智能
+## 01　开源产品
 
-研究一段河岸在暴雨前后的变化，需要先找到同一河段的观测记录，再把变化画在地图上，最后核对影像、分析步骤和结论。三款产品分别面向这些工作，独立开发和发行。
+| 项目 | 你可以做什么 | 从这里开始 |
+| :--- | :--- | :--- |
+| **[EonLociDB](https://github.com/guotao0628/EonLociDB)**<br>时空数据库 | 导入雨量站数据，按流域和时段查询，再用回执核验数据来源。 | [快速开始](https://guotao0628.github.io/EonLociDB-website/quickstart/) · [正式版](https://github.com/guotao0628/EonLociDB/releases/latest) |
+| **[EonLociMap](https://github.com/guotao0628/EonLociMap)**<br>地图开发库 | 打开 GeoJSON，切换图层、拾取要素，体验 Windows 和 Web 二维测试版。 | [在线示例](https://guotao0628.github.io/EonLociMap-website/examples.html) · [API](https://guotao0628.github.io/EonLociMap-website/api.html) |
 
-| 产品 | 可以了解什么 | 发行状态 |
-| --- | --- | --- |
-| [EonLociDB](https://guotao0628.github.io/EonLociDB-website/) | 按区域与时间筛选观测，追溯查询结果的数据来源 | 单机 CLI 正式版 |
-| [EonLociMap](https://guotao0628.github.io/EonLociMap-website/) | 在浏览器中打开 GeoJSON，查看图层、要素与瓦片 | Windows 和 Web 二维预览版 |
-| [GeoAgentBuddy](https://guotao0628.github.io/GeoAgent-Studio/) | 了解遥感与 GIS 实验设计、人工审阅和结果复核的工作台方案 | 开发中，暂未发布 |
+## 02　开源书籍
 
-## 地理智能系列 · 出版规划
+### [《DeepSeek Harness 应用开发实践》](https://github.com/guotao0628/shutongbuddy)
 
-以下三册均未出版。可在[系列图书专区](https://guotao0628.github.io/GeoAgent-Studio/books/)查看编写进展。
+从智能体应用的基础用法入手，结合配套插件与多智能体代码动手实践。
 
-1. [《地理时空大模型导论》](https://guotao0628.github.io/GeoAgent-Studio/book/)　从地理空间和时间两个维度理解大模型。
-2. [《GIS智能体开发设计与实践》](https://guotao0628.github.io/GeoAgent-Studio/gis-agents/)　从需求分析到测试与部署，了解 GIS 智能体的开发过程。
-3. [《GeoAgent Studio智能体实践教程》](https://guotao0628.github.io/GeoAgent-Studio/studio-guide/)　面向地理智能体的应用实践。
+**[在线阅读 ↗](https://guotao0628.github.io/shutongbuddy/)**　·　[下载电子书](https://guotao0628.github.io/shutongbuddy/downloads/)　·　[配套代码](https://github.com/guotao0628/shutongbuddy)
 
-## 大模型与智能体 · 已出版著译作选读
+## 03　正式出版物
 
-| 书名 | 阅读方向 |
-| --- | --- |
-| [《大模型设计模式》](https://guotao0628.github.io/AIDP-Studio/) | 通过 AIDP Studio 图书官网了解六类设计模式，查阅配套资源 |
-| [《Agentic AI 智能体应用开发（第 2 版）》](https://item.jd.com/15351556.html) | 智能体应用的设计与实现 |
-| [《大模型 Agent 应用开发》](https://item.jd.com/14427593.html) | 大模型与工具协作 |
-| [《LangChain 大模型应用开发》](https://item.jd.com/14895126.html) | 使用 LangChain 构建应用 |
+### [《大模型设计模式》](https://guotao0628.github.io/AIDP-Studio/)
 
-**开源在线书**　《DeepSeek Harness 应用开发实践》 · [在线阅读](https://guotao0628.github.io/shutongbuddy/) · [下载](https://guotao0628.github.io/shutongbuddy/downloads/) · [配套代码](https://github.com/guotao0628/shutongbuddy)
+构建大模型应用时，如何选择合适的设计模式？从六类模式入手，了解不同问题的解决思路，并查阅配套资源。
 
-## 实用工具
+**[进入图书专题 ↗](https://guotao0628.github.io/AIDP-Studio/)**　·　[查看 AIDP Studio 仓库](https://github.com/guotao0628/AIDP-Studio)
 
-[TidyEgret](https://guotao0628.github.io/tidyegret-studio/) 提供 Windows 磁盘清理预览。可先在浏览器中用样例体验扫描、逐项核对和恢复，再了解桌面内测版。
+## 04　产品与实验
 
----
-
-[个人网站](https://geoturinglab.com/) · [全部著译作](https://geoturinglab.com/publications.html) · [联系郭涛](mailto:guotao3s@163.com)
+[**GeoAgent<sup>NEXT</sup>**](https://guotao0628.github.io/GeoAgentNEXT/)　按任务选择时空数据库、地图开发库或地理智能工作台。  
+[**GeoAgentBuddy**](https://guotao0628.github.io/GeoAgent-Studio/)　了解遥感与 GIS 实验设计、分析审阅和复现流程。软件开发中。  
+[**TidyEgret**](https://guotao0628.github.io/tidyegret-studio/)　通过在线示例体验磁盘扫描、清理预览与恢复。Windows 内测中。
