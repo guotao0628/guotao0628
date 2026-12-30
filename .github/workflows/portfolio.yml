@@ -1,0 +1,54 @@
+name: Public portfolio
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '23 1 * * 1'
+  push:
+    branches: [main]
+    paths: ['catalog.json','scripts/**','.github/workflows/portfolio.yml']
+permissions:
+  contents: read
+concurrency:
+  group: portfolio-metadata
+  cancel-in-progress: false
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: node scripts/sync.mjs --check
+        if: github.event_name == 'push'
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - run: node scripts/cards.mjs && git diff --exit-code -- README.md README.en.md cards
+  update:
+    if: github.event_name != 'push' && github.ref == 'refs/heads/main'
+    needs: check
+    permissions:
+      contents: write
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: node scripts/sync.mjs && node scripts/cards.mjs
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - name: Publish verified metadata only
+        run: |
+          git add activity.json README.md README.en.md cards/*.svg
+          git diff --cached --check
+          if ! git diff --cached --quiet; then
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git commit -m 'Refresh public release cards and project data'
+            git push origin HEAD:main
+          fi

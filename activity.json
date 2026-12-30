@@ -1,0 +1,136 @@
+[
+  {
+    "repo": "EonLociDB",
+    "stars": 0,
+    "license": "Apache-2.0",
+    "updated": "2026-12-30",
+    "created": "2026-12-29",
+    "events": [
+      {
+        "tag": "v0.1.2",
+        "date": "2026-12-30",
+        "pre": false
+      },
+      {
+        "tag": "v0.1.1",
+        "date": "2026-12-29",
+        "pre": false
+      },
+      {
+        "tag": "v0.1.0",
+        "date": "2026-12-29",
+        "pre": false
+      },
+      {
+        "tag": "v0.1.0-alpha.2",
+        "date": "2026-12-29",
+        "pre": true
+      },
+      {
+        "tag": "v0.1.0-alpha.1",
+        "date": "2026-12-29",
+        "pre": true
+      }
+    ]
+  },
+  {
+    "repo": "EonLociMap",
+    "stars": 0,
+    "license": "Apache-2.0",
+    "updated": "2026-12-30",
+    "created": "2026-12-29",
+    "events": [
+      {
+        "tag": "v0.1.0-beta.2",
+        "date": "2026-12-30",
+        "pre": true
+      },
+      {
+        "tag": "v0.1.0-beta.1",
+        "date": "2026-12-30",
+        "pre": true
+      },
+      {
+        "tag": "v0.1.0-alpha.6",
+        "date": "2026-12-30",
+        "pre": true
+      },
+      {
+        "tag": "v0.1.0-alpha.5",
+        "date": "2026-12-30",
+        "pre": true
+      },
+      {
+        "tag": "v0.1.0-alpha.4",
+        "date": "2026-12-30",
+        "pre": true
+      },
+      {
+        "tag": "v0.1.0-alpha.3",
+        "date": "2026-12-30",
+        "pre": true
+      },
+      {
+        "tag": "v0.1.0-alpha.2",
+        "date": "2026-12-30",
+        "pre": true
+      },
+      {
+        "tag": "v0.1.0-alpha.1",
+        "date": "2026-12-29",
+        "pre": true
+      }
+    ]
+  },
+  {
+    "repo": "shutongbuddy",
+    "stars": 0,
+    "license": "MIT",
+    "updated": "2026-12-07",
+    "created": "2026-09-14",
+    "events": []
+  },
+  {
+    "repo": "AIDP-Studio",
+    "stars": 0,
+    "license": null,
+    "updated": "2026-12-27",
+    "created": "2026-12-24",
+    "events": []
+  },
+  {
+    "repo": "GeoAgentNEXT",
+    "stars": 0,
+    "license": null,
+    "updated": "2026-12-30",
+    "created": "2026-12-30",
+    "events": []
+  },
+  {
+    "repo": "GeoAgent-Studio",
+    "stars": 0,
+    "license": "Apache-2.0",
+    "updated": "2026-12-30",
+    "created": "2026-12-23",
+    "events": []
+  },
+  {
+    "repo": "tidyegret-studio",
+    "stars": 0,
+    "license": null,
+    "updated": "2026-12-23",
+    "created": "2026-12-21",
+    "events": [
+      {
+        "tag": "v0.1.5",
+        "date": "2026-12-21",
+        "pre": true
+      },
+      {
+        "tag": "v0.1.1",
+        "date": "2026-12-21",
+        "pre": true
+      }
+    ]
+  }
+]

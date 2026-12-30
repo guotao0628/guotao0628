@@ -1,0 +1,143 @@
+[
+  {
+    "id": 0,
+    "repo": "EonLociDB",
+    "title": "EonLociDB",
+    "kind": "tools",
+    "z": "时空数据库",
+    "e": "Spatiotemporal database",
+    "desc": "按流域和时段查询雨量站数据，核验观测来源。",
+    "detail": "Query rain gauges by basin and time, then verify where the measurements came from.",
+    "state": "正式版",
+    "status": "Stable",
+    "zhPage": "EonLociDB-website/quickstart/",
+    "enPage": "EonLociDB-website/en/quickstart/",
+    "cta": "快速开始",
+    "action": "Quick start",
+    "fields": [
+      0,
+      1,
+      3
+    ]
+  },
+  {
+    "id": 1,
+    "repo": "EonLociMap",
+    "title": "EonLociMap",
+    "kind": "tools",
+    "z": "地图开发库",
+    "e": "Mapping library",
+    "desc": "打开 GeoJSON，切换图层，查看站点属性。",
+    "detail": "Explore GeoJSON, switch layers and inspect station attributes on a 2D map.",
+    "state": "二维测试版",
+    "status": "2D beta",
+    "zhPage": "EonLociMap-website/examples.html",
+    "enPage": "EonLociMap-website/examples-en.html",
+    "cta": "在线示例",
+    "action": "Try examples",
+    "fields": [
+      0,
+      1,
+      3
+    ]
+  },
+  {
+    "id": 2,
+    "repo": "shutongbuddy",
+    "title": "DeepSeek Harness 应用开发实践",
+    "kind": "books",
+    "z": "开源书籍 · 郭涛 著",
+    "e": "Open book · Guo Tao",
+    "desc": "从备考助手案例入手，动手编写插件，构建多智能体应用。",
+    "detail": "Build a study assistant with plugins and multiple agents. Read the Chinese edition with sample code.",
+    "state": "开放阅读",
+    "status": "Open access",
+    "zhPage": "shutongbuddy/",
+    "enPage": "shutongbuddy/",
+    "cta": "在线阅读",
+    "action": "Read in Chinese",
+    "fields": [
+      1,
+      2
+    ]
+  },
+  {
+    "id": 3,
+    "repo": "AIDP-Studio",
+    "title": "大模型设计模式",
+    "kind": "published",
+    "z": "清华大学出版社 · 中文译著",
+    "e": "Tsinghua University Press · Chinese translation",
+    "desc": "从数据准备到智能体行动，按工程问题查阅六类设计模式。",
+    "detail": "Explore six families of design patterns, from data preparation to agent actions.",
+    "state": "已出版",
+    "status": "Published",
+    "zhPage": "AIDP-Studio/",
+    "enPage": "AIDP-Studio/en/",
+    "cta": "图书专题",
+    "action": "Explore the book",
+    "fields": [
+      1,
+      2
+    ]
+  },
+  {
+    "id": 4,
+    "repo": "GeoAgentNEXT",
+    "title": "GeoAgentNEXT",
+    "kind": "experiments",
+    "z": "地理空间产品导航",
+    "e": "Geospatial products",
+    "desc": "比较数据库、地图开发库与地理分析工作台的用途。",
+    "detail": "Compare storage, mapping and analysis tools for geospatial work.",
+    "state": "产品入口",
+    "status": "Overview",
+    "zhPage": "GeoAgentNEXT/",
+    "enPage": "GeoAgentNEXT/en.html",
+    "cta": "探索产品",
+    "action": "Compare tools",
+    "fields": [
+      1,
+      2
+    ]
+  },
+  {
+    "id": 5,
+    "repo": "GeoAgent-Studio",
+    "title": "GeoAgentBuddy",
+    "kind": "experiments",
+    "z": "地理分析工作台",
+    "e": "Geospatial workbench",
+    "desc": "查看遥感与 GIS 实验的分析流程、人工复核和复现设计。",
+    "detail": "Review proposed workflows for remote sensing, GIS and reproducible experiments.",
+    "state": "开发中",
+    "status": "In development",
+    "zhPage": "GeoAgent-Studio/software/",
+    "enPage": "GeoAgent-Studio/en/software/",
+    "cta": "查看设计",
+    "action": "View design",
+    "fields": [
+      2,
+      3
+    ]
+  },
+  {
+    "id": 6,
+    "repo": "tidyegret-studio",
+    "title": "TidyEgret",
+    "kind": "experiments",
+    "z": "Windows 磁盘管理",
+    "e": "Windows disk tools",
+    "desc": "预览磁盘扫描、清理和恢复流程。",
+    "detail": "Preview disk scanning, cleanup and recovery on Windows.",
+    "state": "Windows 内测",
+    "status": "Windows preview",
+    "zhPage": "tidyegret-studio/",
+    "enPage": "tidyegret-studio/en/",
+    "cta": "查看示例",
+    "action": "See how it works",
+    "fields": [
+      1
+    ]
+  }
+]
